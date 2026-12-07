@@ -72,6 +72,8 @@ public class ClientConnectionHandler implements Runnable, AutoCloseable {
             if (serverRunning.getAsBoolean()) {
                 log.warn("I/O error on connection {}: {}", remote, e.getMessage());
             }
+        } catch (Throwable t) {
+            log.error("Unexpected fatal error on connection {}", remote, t);
         } finally {
             close();
             onCloseCallback.accept(this);

@@ -1,0 +1,425 @@
+/* MedCheck — Medical Teal Theme */
+
+.root {
+    -fx-font-family: "Segoe UI", "System", sans-serif;
+    -fx-font-size: 13px;
+    -fx-text-fill: #263746;
+    -fx-background-color: #F1F6F6;
+}
+
+.label {
+    -fx-text-fill: #263746;
+}
+
+.secondary-text {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 12px;
+}
+
+/* Верхняя панель */
+.topbar {
+    -fx-background-color: #173B4D;
+    -fx-padding: 12 20 12 20;
+    -fx-alignment: center-left;
+    -fx-border-color: #102B38;
+    -fx-border-width: 0 0 1 0;
+}
+
+.topbar-title {
+    -fx-text-fill: #FFFFFF;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.topbar-subtitle {
+    -fx-text-fill: #B6D3D8;
+    -fx-font-size: 12px;
+}
+
+.topbar-meta {
+    -fx-text-fill: #E2F1F1;
+    -fx-font-size: 12px;
+    -fx-background-color: rgba(255, 255, 255, 0.12);
+    -fx-padding: 5 11 5 11;
+    -fx-background-radius: 14;
+}
+
+.topbar-logout-button {
+    -fx-background-color: rgba(255, 255, 255, 0.14);
+    -fx-text-fill: #FFFFFF;
+    -fx-border-color: rgba(255, 255, 255, 0.25);
+    -fx-border-radius: 7;
+    -fx-background-radius: 7;
+    -fx-padding: 6 14 6 14;
+    -fx-min-height: 32;
+    -fx-pref-height: 32;
+    -fx-cursor: hand;
+}
+
+.topbar-logout-button:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.24);
+}
+
+/* Боковая навигация */
+.sidebar {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 14 10 14 10;
+    -fx-spacing: 6;
+    -fx-pref-width: 220;
+}
+
+.nav-section-label {
+    -fx-text-fill: #64748B;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 4 10 4 10;
+}
+
+.nav-button {
+    -fx-background-color: transparent;
+    -fx-border-color: transparent;
+    -fx-text-fill: #263746;
+    -fx-font-size: 13px;
+    -fx-alignment: center-left;
+    -fx-padding: 9 12 9 12;
+    -fx-min-height: 38;
+    -fx-pref-height: 38;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-cursor: hand;
+    -fx-max-width: Infinity;
+}
+
+.nav-button:hover {
+    -fx-background-color: #F1F6F6;
+}
+
+.nav-button-active {
+    -fx-background-color: #DCF2EF;
+    -fx-border-color: #B4E2DC;
+    -fx-text-fill: #173B4D;
+    -fx-font-weight: bold;
+}
+
+.nav-button-active:hover {
+    -fx-background-color: #D2ECE8;
+}
+
+/* Карточки и заголовки */
+.card {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1;
+    -fx-border-radius: 11;
+    -fx-background-radius: 11;
+    -fx-padding: 16;
+}
+
+.brand-hero {
+    -fx-text-fill: #173B4D;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+.page-title {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #173B4D;
+}
+
+.section-title {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #173B4D;
+}
+
+/* Предупреждения и подсказки */
+.disclaimer-banner {
+    -fx-background-color: #FFF0CF;
+    -fx-border-color: #E8C77B;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-text-fill: #5C3D04;
+    -fx-font-size: 13px;
+}
+
+.selected-drug-box {
+    -fx-background-color: #EAF7F5;
+    -fx-border-color: #218C83;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-text-fill: #173B4D;
+    -fx-font-weight: bold;
+}
+
+.unselected-drug-box {
+    -fx-background-color: #E9EAF0;
+    -fx-border-color: #CFD5DE;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 10 14 10 14;
+    -fx-text-fill: #475569;
+}
+
+/* Кнопки и поля ввода */
+.button {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1;
+    -fx-text-fill: #263746;
+    -fx-font-size: 13px;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 7 14 7 14;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-cursor: hand;
+}
+
+.button:hover {
+    -fx-background-color: #F1F6F6;
+    -fx-border-color: #C7D6D6;
+}
+
+.primary-button {
+    -fx-background-color: #218C83;
+    -fx-border-color: #218C83;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 7 16 7 16;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-cursor: hand;
+}
+
+.primary-button:hover {
+    -fx-background-color: #1A726B;
+    -fx-border-color: #1A726B;
+}
+
+.danger-button {
+    -fx-background-color: #C94A4A;
+    -fx-border-color: #C94A4A;
+    -fx-text-fill: #FFFFFF;
+    -fx-font-weight: bold;
+    -fx-background-radius: 8;
+    -fx-border-radius: 8;
+    -fx-padding: 7 14 7 14;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-cursor: hand;
+}
+
+.danger-button:hover {
+    -fx-background-color: #B03A3A;
+    -fx-border-color: #B03A3A;
+}
+
+.text-field, .password-field, .combo-box-base {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-min-height: 36;
+    -fx-pref-height: 36;
+    -fx-padding: 4 10 4 10;
+    -fx-text-fill: #263746;
+}
+
+.text-field:focused, .password-field:focused, .combo-box-base:focused, .text-area:focused {
+    -fx-border-color: #218C83;
+}
+
+.text-area {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-text-fill: #263746;
+}
+
+/* Таблицы и списки */
+.table-view, .list-view {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 2;
+}
+
+.table-view .column-header-background {
+    -fx-background-color: #F4F9F9;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 0 0 1 0;
+}
+
+.table-view .column-header, .table-view .filler {
+    -fx-background-color: transparent;
+    -fx-size: 38px;
+}
+
+.table-view .column-header .label {
+    -fx-text-fill: #173B4D;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+}
+
+.table-row-cell {
+    -fx-cell-size: 38px;
+    -fx-border-color: transparent transparent #EFF4F4 transparent;
+}
+
+.table-row-cell:odd {
+    -fx-background-color: #FAFDFD;
+}
+
+.table-row-cell:filled:selected,
+.table-view:focused .table-row-cell:filled:selected,
+.list-cell:filled:selected,
+.list-view:focused .list-cell:filled:selected {
+    -fx-background-color: #D8F1EE;
+    -fx-text-fill: #173B4D;
+}
+
+.table-row-cell:filled:selected .table-cell {
+    -fx-text-fill: #173B4D;
+}
+
+/* Вкладки */
+.tab-pane .tab-header-area .tab-header-background {
+    -fx-background-color: transparent;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 0 0 1 0;
+}
+
+.tab-pane .tab {
+    -fx-background-color: #F1F6F6;
+    -fx-border-color: #DFE8E8;
+    -fx-border-radius: 7 7 0 0;
+    -fx-background-radius: 7 7 0 0;
+    -fx-padding: 6 14 6 14;
+}
+
+.tab-pane .tab:selected {
+    -fx-background-color: #FFFFFF;
+    -fx-border-color: #218C83 #DFE8E8 #FFFFFF #DFE8E8;
+    -fx-border-width: 2 1 1 1;
+}
+
+.tab-pane .tab:selected .tab-label {
+    -fx-text-fill: #173B4D;
+    -fx-font-weight: bold;
+}
+
+/* Статусная строка и бейджи соединения */
+.status-bar {
+    -fx-background-color: #E7EFEF;
+    -fx-border-color: #DFE8E8;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 7 16 7 16;
+    -fx-alignment: center-left;
+}
+
+.badge-connected {
+    -fx-background-color: #DDF3E7;
+    -fx-border-color: #8FCFA9;
+    -fx-text-fill: #14532D;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 11px;
+}
+
+.badge-reconnecting {
+    -fx-background-color: #FFF0CF;
+    -fx-border-color: #E8C77B;
+    -fx-text-fill: #7C4A03;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 11px;
+}
+
+.badge-disconnected {
+    -fx-background-color: #FCE3DF;
+    -fx-border-color: #E79B90;
+    -fx-text-fill: #7F1D1D;
+    -fx-font-weight: bold;
+    -fx-padding: 3 10 3 10;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 11px;
+}
+
+/* Цвета состояний и бейджей риска */
+.risk-badge {
+    -fx-padding: 3 9 3 9;
+    -fx-background-radius: 10;
+    -fx-border-radius: 10;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.risk-low {
+    -fx-background-color: #DDF3E7;
+    -fx-border-color: #9DD6B7;
+    -fx-border-width: 1;
+    -fx-text-fill: #14532D;
+}
+
+.risk-moderate {
+    -fx-background-color: #FFF0CF;
+    -fx-border-color: #E8C77B;
+    -fx-border-width: 1;
+    -fx-text-fill: #7C4A03;
+}
+
+.risk-high {
+    -fx-background-color: #FCE3DF;
+    -fx-border-color: #E79B90;
+    -fx-border-width: 1;
+    -fx-text-fill: #7F1D1D;
+}
+
+.risk-none {
+    -fx-background-color: #E9EAF0;
+    -fx-border-color: #CBD5E1;
+    -fx-border-width: 1;
+    -fx-text-fill: #334155;
+}
+
+.risk-duplicate {
+    -fx-background-color: #EFE9FA;
+    -fx-border-color: #C4B5FD;
+    -fx-border-width: 1;
+    -fx-text-fill: #4C1D95;
+}
+
+.finding-card {
+    -fx-padding: 12;
+    -fx-border-radius: 9;
+    -fx-background-radius: 9;
+}
+
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-background: #F1F6F6;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: #F1F6F6;
+}

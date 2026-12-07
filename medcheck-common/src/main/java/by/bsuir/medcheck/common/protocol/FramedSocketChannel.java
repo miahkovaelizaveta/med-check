@@ -13,10 +13,6 @@ import java.net.Socket;
 import java.net.SocketTimeoutException;
 import java.util.Objects;
 
-/**
- * Потокобезопасная обёртка над TCP-сокетом с кадрированием:
- * [4-байтовая длина big-endian] + [полезная нагрузка JSON в UTF-8].
- */
 public class FramedSocketChannel implements AutoCloseable {
 
     public static final int DEFAULT_MAX_FRAME_SIZE_BYTES = 2 * 1024 * 1024;
@@ -62,6 +58,11 @@ public class FramedSocketChannel implements AutoCloseable {
     public <T> T receive(Class<T> type) throws IOException {
         byte[] payload = readFrameBytes();
         return JsonCodec.fromJsonBytes(payload, type);
+    }
+
+    public <T> T receive(JavaType javaType) throws IOException {
+        byte[] payload = readFrameBytes();
+        return JsonCodec.fromJsonBytes(payload, javaType);
     }
 
     public <T> T receiveResponse(Class<T> dataType) throws IOException {
