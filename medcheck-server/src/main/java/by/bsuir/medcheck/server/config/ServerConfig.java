@@ -130,7 +130,7 @@ public final class ServerConfig {
         private int socketTimeoutMs = 30_000;
         private int maxFrameSizeBytes = 2 * 1024 * 1024;
         private String catalogVersion = "v1.0-edu-test";
-        private String dbUrl = "jdbc:postgresql://localhost:5432/medcheck_db";
+        private String dbUrl = "jdbc:postgresql://localhost:5432/medcheck";
         private String dbUsername = "medcheck";
         private String dbPassword = "";
         private int dbPoolSize = 10;
